@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MISSION KEYBOARD — Secret Agent Training</title>
+<style>
+:root{--bg:#07111d;--panel:#101f2d;--panel2:#142838;--line:#294657;--green:#73f5b2;--cyan:#6edcf4;--text:#eef7f4;--muted:#a9bfbd;--yellow:#ffd66b;--red:#ff7f83}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#16384a 0%,#07111d 58%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+header{max-width:1050px;margin:auto;padding:28px 22px 12px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-weight:900;letter-spacing:2px;color:var(--green);font-size:clamp(18px,3vw,26px)}.tag{color:var(--muted);font-size:12px;letter-spacing:2px}
+main{max-width:900px;margin:18px auto 60px;padding:0 18px}.panel{background:linear-gradient(145deg,rgba(20,40,56,.98),rgba(12,27,40,.98));border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,36px);box-shadow:0 18px 60px #0005}
+.kicker{color:var(--green);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}h1{font-size:clamp(30px,6vw,52px);line-height:1.04;margin:12px 0}h2{font-size:clamp(23px,4vw,32px);margin:10px 0 14px}p{line-height:1.6;color:#d4e4e1}.muted{color:var(--muted)}.hero{text-align:center;padding:35px 20px}.hero .emblem{font-size:58px;margin-bottom:10px}.hero p{max-width:620px;margin:16px auto 25px}
+button{border:0;border-radius:12px;padding:13px 19px;font-weight:800;font-size:15px;cursor:pointer;transition:.15s}button:hover{transform:translateY(-1px);filter:brightness(1.08)}button:focus-visible,input:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}.primary{background:var(--green);color:#082018}.secondary{background:#203b4e;color:var(--text);border:1px solid #3b5c70}.hint{background:#3a3440;color:#ffe4a0;border:1px solid #695b46}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.topline{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:18px}.progress{height:9px;background:#203746;border-radius:99px;overflow:hidden;flex:1}.progress>div{height:100%;background:linear-gradient(90deg,var(--green),var(--cyan));width:0;transition:width .3s}.levelpill{font-size:12px;color:var(--green);border:1px solid #3c7964;padding:7px 10px;border-radius:99px;white-space:nowrap}
+.task{background:#0a1925;border:1px solid #294656;border-radius:15px;padding:18px;margin:18px 0}.target{font-size:clamp(21px,4vw,30px);font-weight:900;letter-spacing:1px;color:var(--yellow);overflow-wrap:anywhere}.field{width:100%;background:#07131e;border:1px solid #456274;border-radius:10px;color:white;padding:14px 15px;font-size:18px;margin:10px 0 5px}.feedback{min-height:28px;font-weight:700;margin:8px 0}.good{color:var(--green)}.bad{color:var(--red)}.stepdots{display:flex;gap:7px;margin:18px 0}.dot{width:9px;height:9px;border-radius:50%;background:#345064}.dot.done{background:var(--green)}.dot.active{background:var(--yellow);box-shadow:0 0 10px #ffd66b88}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}.tile{background:#0a1925;border:1px solid var(--line);border-radius:12px;padding:13px}.tile b{display:block;color:var(--green);font-size:19px;margin-bottom:4px}.notice{border-left:3px solid var(--cyan);padding:10px 14px;background:#102b3b;border-radius:0 10px 10px 0;color:#d9eeef;margin:14px 0}.hidden{display:none!important}.keyboard{display:grid;grid-template-columns:repeat(7,minmax(30px,1fr));gap:6px;margin:14px 0}.key{background:#1b3445;border:1px solid #476274;border-radius:7px;text-align:center;padding:9px 3px;font-weight:800;font-size:13px}.key.wide{grid-column:span 2;color:var(--green)}.key small{display:block;font-size:10px;color:var(--muted);font-weight:500}.modal{position:fixed;inset:0;background:#000b;display:grid;place-items:center;padding:18px;z-index:5}.modalbox{max-width:600px;width:100%;max-height:85vh;overflow:auto;background:#102333;border:1px solid #507083;border-radius:18px;padding:24px}.symbol-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px}.symbol-list div{background:#071723;border:1px solid var(--line);border-radius:9px;padding:10px;text-align:center}.symbol-list strong{font-size:22px;color:var(--yellow);display:block}.footer{text-align:center;color:#718d91;font-size:12px;margin:22px}
+@media(max-width:520px){header{align-items:flex-start;flex-direction:column}.topline{align-items:flex-start;flex-direction:column}.progress{width:100%;flex:auto}}
+</style>
+</head>
+<body>
+<header><div><div class="brand">▣ MISSION KEYBOARD</div><div class="tag">SECRET AGENT TRAINING PROGRAM</div></div><div class="tag">AZERTY EDITION · LEVEL 04</div></header>
+<main>
+<section id="home" class="panel hero">
+ <div class="emblem">🕵️‍♀️</div><div class="kicker">Topgeheime rekruteringsopdracht</div>
+ <h1>WORD EEN<br><span style="color:var(--green)">KEYBOARD AGENT</span></h1>
+ <p>Agent, we hebben jouw hulp nodig. Doorloop vijf trainingslevels, kraak de codes en bewijs dat jij vlot met het toetsenbord kunt werken. Alleen wie elke opdracht correct uitvoert, geraakt tot de geheime eindmissie.</p>
+ <div class="notice">💡 Gebruik het Belgische AZERTY-toetsenbord. Neem je tijd en typ precies wat je ziet.</div>
+ <button class="primary" onclick="startMission()">START DE MISSIE →</button>
+</section>
+<section id="game" class="panel hidden">
+ <div class="topline"><div class="progress"><div id="bar"></div></div><span class="levelpill" id="levelLabel">LEVEL 1 / 5</span></div>
+ <div class="kicker" id="levelKicker">TRAINING 01</div><h2 id="levelTitle"></h2><p id="levelIntro"></p>
+ <div class="stepdots" id="dots"></div>
+ <div class="task">
+  <div class="muted" id="taskLabel">Typ exact:</div><div class="target" id="target"></div>
+  <input id="answer" class="field" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Typ je antwoord" placeholder="Typ hier je antwoord...">
+  <div class="feedback" id="feedback" aria-live="polite"></div>
+  <div class="row"><button class="primary" id="checkBtn" onclick="checkAnswer()">CONTROLEER CODE</button><button class="secondary hidden" id="nextBtn" onclick="nextStep()">VOLGENDE →</button><button class="hint" id="hintBtn" onclick="showHint()">💡 HINT</button></div>
+ </div>
+ <div class="row" style="justify-content:space-between"><span class="muted" id="stepLabel">Opdracht 1</span><button class="secondary" onclick="goHome()">← Terug naar start</button></div>
+</section>
+<section id="success" class="panel hero hidden"><div class="emblem">🏆</div><div class="kicker">Toegang verleend</div><h1 style="color:var(--green)">MISSION<br>ACCOMPLISHED!</h1><p>Fantastisch werk, agent. Je hebt alle vijf trainingslevels voltooid. Je bent officieel geslaagd voor de Keyboard Agent Training.</p><div class="tile" style="max-width:340px;margin:20px auto"><b>★ CERTIFIED KEYBOARD AGENT ★</b><span class="muted">Missiecode: K-B-O-A-R-D</span></div><button class="primary" onclick="restart()">SPEEL OPNIEUW</button></section>
+<div class="footer">MISSION KEYBOARD · Oefenwebsite voor klas 4 · Geen gegevens worden verstuurd.</div>
+</main>
+<div id="hintModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="hintTitle"><div class="modalbox"><div class="topline"><h2 id="hintTitle">💡 Agentenhint</h2><button class="secondary" onclick="closeHint()">SLUITEN ✕</button></div><div id="hintContent"></div></div></div>
+<script>
+const levels = [
+ {title:"Letter Lock",kicker:"TRAINING 01 · HOOFDLETTERS",intro:"Een agent moet hoofdletters en kleine letters kunnen gebruiken. Volg de opdrachten stap voor stap. Houd Shift ingedrukt terwijl je de letter typt om één hoofdletter te maken.",steps:[
+  {label:"Opdracht 1 · Kleine letters",target:"keyboard",hint:"Typ alle letters klein. Gebruik geen Shift of Caps Lock."},
+  {label:"Opdracht 2 · Hoofdletters",target:"MISSION",hint:"Houd Shift ingedrukt terwijl je de letters typt, of gebruik Caps Lock."},
+  {label:"Opdracht 3 · Begin met een hoofdletter",target:"Mission",hint:"Gebruik Shift voor de eerste letter. De rest typ je zonder Shift."},
+  {label:"Opdracht 4 · Afwisselende letters",target:"MiSsIoN",hint:"Kijk goed naar elke letter. Gebruik Shift alleen bij de hoofdletters."},
+  {label:"Opdracht 5 · Geheim wachtwoord",target:"SeCrEtCoDe",hint:"De hoofdletters zijn S, C en C. Gebruik Shift voor die letters."}
+ ]},
+ {title:"Number & Symbol Breaker",kicker:"TRAINING 02 · CIJFERS",intro:"Tijd voor cijfers en tekens. Op een Belgisch AZERTY-toetsenbord typ je de cijfers op de bovenste toetsenrij met Shift ingedrukt. Je hebt geen numeriek klavier nodig.",steps:[
+  {label:"Opdracht 1 · Eén cijfer",target:"4",hint:"Houd Shift ingedrukt en druk op de toets met het cijfer 4 op de bovenste rij."},
+  {label:"Opdracht 2 · Cijfercode",target:"826",hint:"Houd Shift ingedrukt voor elk cijfer. Laat Shift los tussen de cijfers mag ook."},
+  {label:"Opdracht 3 · Jaartal",target:"2030",hint:"Typ vier cijfers met Shift op de bovenste toetsenrij."},
+  {label:"Opdracht 4 · Agentnummer",target:"684",hint:"Gebruik de bovenste toetsenrij en houd Shift ingedrukt voor elk cijfer."},
+  {label:"Opdracht 5 · Codecombinatie",target:"Agent2027",hint:"Typ eerst Agent. Voor 2027 gebruik je Shift + de toetsen van de bovenste rij."}
+ ]},
+ {title:"Symbol Breaker",kicker:"TRAINING 03 · SPECIALE TEKENS",intro:"Een geheime code bevat vaak speciale tekens. Gebruik de hint om de symbolen op jouw Belgische AZERTY-toetsenbord terug te vinden. Sommige tekens vragen Shift of AltGr.",steps:[
+  {label:"Opdracht 1 · Apenstaartje",target:"@",hint:"Zoek @ op de toetsen van je Belgische AZERTY-toetsenbord. Vaak gebruik je hiervoor AltGr. Bekijk de toetsen op je eigen klavier."},
+  {label:"Opdracht 2 · Hashtag",target:"#",hint:"Zoek # op je Belgische AZERTY-toetsenbord. Controleer de kleine tekens op de toetsen en probeer Shift of AltGr."},
+  {label:"Opdracht 3 · Uitroepteken",target:"!",hint:"Zoek ! op je Belgische AZERTY-toetsenbord. Gebruik de toetscombinatie die op jouw klavier staat aangegeven."},
+  {label:"Opdracht 4 · Tekens samen",target:"!?.,",hint:"Typ de vier tekens in de juiste volgorde. Kijk goed op je toetsenbord en gebruik Shift of AltGr waar nodig."},
+  {label:"Opdracht 5 · Agentcode",target:"Ninja@Home",hint:"Typ Ninja, daarna @, daarna Home. De hoofdletters maak je met Shift."}
+ ]},
+ {title:"Message Decoder",kicker:"TRAINING 04 · EEN BERICHT TYPEN",intro:"Een agent moet foutloos berichten kunnen typen. Let op hoofdletters, spaties, leestekens en cijfers. Typ de volledige zin exact over.",steps:[
+  {label:"Opdracht 1 · Typ het bericht",target:"Hallo! Mijn naam is Noor. Ik zit in klas 4B en ik ben 10 jaar. Mijn hobby's zijn tekenen, fietsen en gamen.",hint:"Lees de zin rustig. Let op de hoofdletters H, M, N, I en B. Vergeet de spaties en leestekens niet."}
+ ]},
+ {title:"Final Login",kicker:"TRAINING 05 · TOEGANG TOT HET SYSTEEM",intro:"Laatste test! Vul de drie fictieve accountgegevens exact in. Deze gegevens zijn enkel oefenmateriaal: er wordt niets verstuurd of opgeslagen.",steps:[
+  {label:"Opdracht 1 · Gebruikersnaam",target:"Hacker684",hint:"Typ Hacker en voeg daarna de cijfers 684 toe. Gebruik Shift voor de cijfers op AZERTY."},
+  {label:"Opdracht 2 · E-mailadres",target:"ninja.hacker@school.be",hint:"Let op de puntjes en het @-teken. Controleer elk teken voor je indient."},
+  {label:"Opdracht 3 · Wachtwoord",target:"Ninja4Life2030:)",hint:"Let op de hoofdletters N en L, de cijfers en de tekens : en ). Typ alles exact."}
+ ]}
+];
+let levelIndex=0,stepIndex=0;
+const $=id=>document.getElementById(id);
+function startMission(){levelIndex=0;stepIndex=0;$('home').classList.add('hidden');$('success').classList.add('hidden');$('game').classList.remove('hidden');render()}
+function goHome(){$('game').classList.add('hidden');$('home').classList.remove('hidden')}
+function restart(){startMission()}
+function render(){
+ const l=levels[levelIndex],s=l.steps[stepIndex];$('levelTitle').textContent=l.title;$('levelKicker').textContent=l.kicker;$('levelIntro').textContent=l.intro;$('levelLabel').textContent='LEVEL '+(levelIndex+1)+' / 5';$('bar').style.width=((levelIndex+stepIndex/l.steps.length)/5*100)+'%';$('taskLabel').textContent=s.label;$('target').textContent=s.target;$('stepLabel').textContent='Opdracht '+(stepIndex+1)+' van '+l.steps.length;$('answer').value='';$('feedback').textContent='';$('feedback').className='feedback';$('checkBtn').classList.remove('hidden');$('nextBtn').classList.add('hidden');$('hintBtn').classList.remove('hidden');$('answer').disabled=false;
+ $('dots').innerHTML=l.steps.map((_,i)=>'<span class="dot '+(i<stepIndex?'done':i===stepIndex?'active':'')+'"></span>').join('');
+ $('answer').focus();
+}
+function checkAnswer(){const expected=levels[levelIndex].steps[stepIndex].target;const actual=$('answer').value;if(actual===expected){$('feedback').textContent='✓ Correct, agent! Code aanvaard.';$('feedback').className='feedback good';$('checkBtn').classList.add('hidden');$('hintBtn').classList.add('hidden');$('nextBtn').classList.remove('hidden');$('answer').disabled=true}else{$('feedback').textContent='✕ Nog niet juist. Controleer hoofdletters, cijfers, spaties en tekens.';$('feedback').className='feedback bad';$('answer').focus()}}
+function nextStep(){if(stepIndex<levels[levelIndex].steps.length-1){stepIndex++;render();return}if(levelIndex<levels.length-1){levelIndex++;stepIndex=0;render();return}$('game').classList.add('hidden');$('success').classList.remove('hidden')}
+function showHint(){const l=levels[levelIndex],s=l.steps[stepIndex];let html='<p>'+s.hint+'</p>';if(levelIndex===2){html+='<h3>Symbolen om te oefenen</h3><div class="symbol-list">'+['#','@','!','.','(',')','?',',',':','é','è','/','%'].map(x=>'<div><strong>'+x+'</strong><span class="muted">Zoek op AZERTY</span></div>').join('')+'</div><div class="notice">Shift = houd de Shift-toets ingedrukt terwijl je een andere toets indrukt. AltGr = houd AltGr ingedrukt terwijl je een andere toets indrukt. De exacte combinatie kan je aflezen op de toetsopschriften van jouw Belgische toetsenbord.</div><div class="keyboard"><div class="key">1<small>&amp;</small></div><div class="key">2<small>é</small></div><div class="key">3<small>"</small></div><div class="key">4<small>'</small></div><div class="key">5<small>(</small></div><div class="key">6<small>§</small></div><div class="key">7<small>è</small></div><div class="key">8<small>!</small></div><div class="key">9<small>ç</small></div><div class="key">0<small>à</small></div><div class="key">°<small>)</small></div><div class="key">-<small>_</small></div><div class="key wide">SHIFT <small>houd ingedrukt</small></div><div class="key wide">ALT GR <small>houd ingedrukt</small></div></div>'}
+ $('hintContent').innerHTML=html;$('hintModal').classList.remove('hidden')}
+function closeHint(){$('hintModal').classList.add('hidden')}
+$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'&&!$('checkBtn').classList.contains('hidden'))checkAnswer()});
+$('hintModal').addEventListener('click',e=>{if(e.target===$('hintModal'))closeHint()});
+</script>
+</body></html>
