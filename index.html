@@ -24,7 +24,7 @@ button{border:0;border-radius:12px;padding:13px 19px;font-weight:800;font-size:1
  <h1>WORD EEN<br><span style="color:var(--green)">KEYBOARD AGENT</span></h1>
  <p>Agent, we hebben jouw hulp nodig. Doorloop vijf trainingslevels, kraak de codes en bewijs dat jij vlot met het toetsenbord kunt werken. Alleen wie elke opdracht correct uitvoert, geraakt tot de geheime eindmissie.</p>
  <div class="notice">💡 Gebruik het Belgische AZERTY-toetsenbord. Neem je tijd en typ precies wat je ziet.</div>
- <button class="primary" id="startButton" type="button">START DE MISSIE →</button>
+ <button class="primary" type="button" onclick="window.startMission()">START DE MISSIE →</button>
 </section>
 <section id="game" class="panel hidden">
  <div class="topline"><div class="progress"><div id="bar"></div></div><span class="levelpill" id="levelLabel">LEVEL 1 / 5</span></div>
@@ -76,7 +76,7 @@ const levels = [
 ];
 let levelIndex=0,stepIndex=0;
 const $=id=>document.getElementById(id);
-function startMission(){levelIndex=0;stepIndex=0;$('home').classList.add('hidden');$('success').classList.add('hidden');$('game').classList.remove('hidden');render()}
+window.startMission=function(){levelIndex=0;stepIndex=0;$('home').classList.add('hidden');$('success').classList.add('hidden');$('game').classList.remove('hidden');render()}
 function goHome(){$('game').classList.add('hidden');$('home').classList.remove('hidden')}
 function restart(){startMission()}
 function render(){
@@ -91,6 +91,6 @@ function showHint(){const l=levels[levelIndex],s=l.steps[stepIndex];let html='<p
 function closeHint(){$('hintModal').classList.add('hidden')}
 $('answer').addEventListener('keydown',e=>{if(e.key==='Enter'&&!$('checkBtn').classList.contains('hidden'))checkAnswer()});
 $('hintModal').addEventListener('click',e=>{if(e.target===$('hintModal'))closeHint()});
-$('startButton').addEventListener('click',startMission);
+
 </script>
 </body></html>
